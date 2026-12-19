@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 320dp x 180dp Android TV banner (art is 640x360 px) -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <bitmap
+            android:src="@drawable/tv_banner_art"
+            android:gravity="fill" />
+    </item>
+</layer-list>

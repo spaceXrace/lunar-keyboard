@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lunar Keyboard for Android</string>
+    <string name="lunar_keyboard_name">Lunar Keyboard</string>
+    <string name="lunar_keyboard_subtype_de">Deutsch (Lunar)</string>
+    <string name="lunar_keyboard_subtype_en">English (Lunar)</string>
+</resources>
