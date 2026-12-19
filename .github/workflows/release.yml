@@ -73,8 +73,8 @@ jobs:
         run: |
           VER="${{ steps.version.outputs.version }}"
           mkdir -p dist
-          cp app/build/outputs/apk/release/app-release.apk "dist/lunar-keyboard-${VER}.apk"
-          (cd dist && sha256sum "lunar-keyboard-${VER}.apk" > SHA256SUMS.txt)
+          cp app/build/outputs/apk/release/app-release.apk "dist/lunar-keyboard.apk"
+          (cd dist && sha256sum "lunar-keyboard.apk" > SHA256SUMS.txt)
           ls -la dist
 
       - name: Publish GitHub Release
@@ -85,9 +85,9 @@ jobs:
         run: |
           TAG="v${VER}"
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" "dist/lunar-keyboard-${VER}.apk" dist/SHA256SUMS.txt --clobber
+            gh release upload "$TAG" "dist/lunar-keyboard.apk" dist/SHA256SUMS.txt --clobber
           else
-            gh release create "$TAG" "dist/lunar-keyboard-${VER}.apk" dist/SHA256SUMS.txt \
+            gh release create "$TAG" "dist/lunar-keyboard.apk" dist/SHA256SUMS.txt \
               --title "Lunar Keyboard ${TAG}" \
               --generate-notes
           fi

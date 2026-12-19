@@ -53,7 +53,7 @@ Lunar Keyboard is installed and enabled automatically by either:
 
 ### Option B: Manual APK Install (Without ADB)
 
-1. Download `lunar-keyboard-<version>.apk` from [GitHub Releases](https://github.com/spaceXrace/lunar-keyboard/releases/latest).
+1. Download [`lunar-keyboard.apk`](https://github.com/spaceXrace/lunar-keyboard/releases/latest/download/lunar-keyboard.apk) from [GitHub Releases](https://github.com/spaceXrace/lunar-keyboard/releases/latest).
 2. Sideload it onto your Android TV / NVIDIA Shield (via USB drive, Downloader, or Send Files to TV).
 3. Open **Android TV Settings → Device Preferences → Keyboard → Manage Keyboards** (or **Current Keyboard**), then enable and select **Lunar Keyboard**.
 
@@ -62,7 +62,7 @@ Lunar Keyboard is installed and enabled automatically by either:
 Some newer Android TV and Google TV builds hide third-party keyboards in system Settings. In that case, enable and activate Lunar Keyboard over ADB:
 
 ```bash
-adb install -r lunar-keyboard-<version>.apk
+adb install -r lunar-keyboard.apk
 adb shell pm grant dev.lunar.keyboard android.permission.RECORD_AUDIO
 adb shell ime enable dev.lunar.keyboard/.LunarImeService
 adb shell ime set dev.lunar.keyboard/.LunarImeService
