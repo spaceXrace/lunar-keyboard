@@ -53,8 +53,8 @@ Lunar Keyboard is installed and enabled automatically by either:
 
 ### Option B: Manual APK Install (Without ADB)
 
-1. Download [`lunar-keyboard.apk`](https://github.com/spaceXrace/lunar-keyboard/releases/latest/download/lunar-keyboard.apk) from [GitHub Releases](https://github.com/spaceXrace/lunar-keyboard/releases/latest).
-2. Sideload it onto your Android TV / NVIDIA Shield (via USB drive, Downloader, or Send Files to TV).
+1. Download [`lunar-keyboard.apk`](https://github.com/spaceXrace/lunar-keyboard/releases/latest/download/lunar-keyboard.apk) from [GitHub Releases](https://github.com/spaceXrace/lunar-keyboard/releases/latest) — or enter **AFTVnews Downloader Code `8989125`** directly on your TV.
+2. Sideload it onto your Android TV / NVIDIA Shield (via AFTVnews Downloader, USB drive, or Send Files to TV).
 3. Open **Android TV Settings → Device Preferences → Keyboard → Manage Keyboards** (or **Current Keyboard**), then enable and select **Lunar Keyboard**.
 
 ### Option C: Manual Install &amp; Enable via ADB
